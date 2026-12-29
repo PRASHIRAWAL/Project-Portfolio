@@ -207,9 +207,9 @@ Farmer-facing PWA (English / Marathi / Hindi)
 
 **Department of Computer Engineering, Vidyalankar Institute of Technology, Mumbai**
 
+- Prashi Rawal
 - Tanisha Sharma
 - Srishti Yadav
-- Prashi Rawal
 - Purvaj Gaonkar
 
 **Faculty Guide:** Dr. Kavita Shirsat
